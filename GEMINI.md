@@ -14,8 +14,8 @@ IT英単語を効率的に学習するためのSwiftUIアプリケーション�
     - `WordListView`: 登録単語の一覧・検索・編集。
     - `AddWordView` / `EditWordView`: 単語の追加・編集。
 - **Data**:
-    - `initial_words.csv`: IT英単語100選のデータ。
-    - `DataLoader.swift`: CSVからの初期データ読み込み。起動時に既存データをクリアし、IT単語に入れ替えるロジックを保持。
+    - `word_app/initial_words.csv`: IT英単語100選のデータ（アプリのバンドルに含めるため `word_app/` 配下に置く）。
+    - `DataLoader.swift`: CSVからの初期データ読み込み。初回のみ取り込み、既存の単語や学習履歴は消さない（同じ英単語は重複追加しない）。
 
 ## 技術スタック
 
